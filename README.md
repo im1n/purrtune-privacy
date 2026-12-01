@@ -1,11 +1,7 @@
-# kosmaos.com
+# 運勢通 Purrtune
 
-kosmaos.com 網站（GitHub Pages，網域設定在 `CNAME`）。
+運勢通 Purrtune iOS App 的支援頁面與隱私權政策。
 
-- 首頁：https://kosmaos.com/
-- 運勢通 Purrtune 支援頁面：https://kosmaos.com/purrtune/
-- 運勢通 Purrtune 隱私權政策 / Privacy Policy：https://kosmaos.com/purrtune/privacy-policy.html
-- AdMob app-ads.txt：https://kosmaos.com/app-ads.txt
+- 支援頁面：https://im1n.github.io/purrtune-privacy/
+- 隱私權政策 / Privacy Policy：https://im1n.github.io/purrtune-privacy/privacy-policy.html
 - 問題回報 / Contact：https://github.com/im1n/purrtune-privacy/issues
-
-舊網址 `/privacy-policy.html` 會自動轉到新位置。
